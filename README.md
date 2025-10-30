@@ -107,7 +107,7 @@ er_destroy(router);
 
 ```cmake
 # Clone the repository
-git clone https://github.com/yourorg/event-router.git
+git clone https://github.com/IvoBrandao/event-router.git
 cd event-router
 
 # Configure build options
